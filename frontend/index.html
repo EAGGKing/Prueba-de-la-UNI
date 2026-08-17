@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+  <title>Paraguay360</title>
+  <!-- Enlace al CSS -->
+  <link rel="stylesheet" href="style.css">
+  <!-- Enlace al Manifest para la PWA -->
+  <link rel="manifest" href="manifest.json">
+  <!-- Color de la barra de estado en celular -->
+  <meta name="theme-color" content="#0d6efd">
+</head>
+<body>
+  <!-- Encabezado -->
+  <header>
+    <h1>🌍 Paraguay360</h1>
+    <p>Descubrí tu próximo destino</p>
+  </header>
+
+  <!-- Buscador -->
+  <div class="buscador">
+    <input type="text" id="searchInput" placeholder="Buscar por nombre o región...">
+  </div>
+
+  <!-- Contenedor de tarjetas de destinos -->
+  <div id="destinosContainer" class="destinos-grid">
+    <!-- Aquí el JavaScript pintará los destinos -->
+    <p class="cargando">Cargando destinos...</p>
+  </div>
+
+  <!-- Pie de página -->
+  <footer>
+    <p>Hecho por Camila, Kevin, Pablo, Diego y Eder</p>
+  </footer>
+
+  <!-- Enlace al JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>

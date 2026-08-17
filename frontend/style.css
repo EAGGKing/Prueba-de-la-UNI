@@ -1,0 +1,147 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+body {
+  background: #f4f7fc;
+  padding: 16px;
+  min-height: 100vh;
+}
+
+header {
+  background: linear-gradient(135deg, #0d6efd, #0a58ca);
+  color: white;
+  padding: 20px 15px;
+  border-radius: 20px;
+  text-align: center;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 12px rgba(13, 110, 253, 0.3);
+}
+
+header h1 {
+  font-size: 28px;
+  font-weight: bold;
+}
+header p {
+  opacity: 0.9;
+  margin-top: 5px;
+}
+
+.buscador {
+  margin-bottom: 20px;
+}
+.buscador input {
+  width: 100%;
+  padding: 14px 18px;
+  border: none;
+  border-radius: 50px;
+  font-size: 16px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  background: white;
+  border: 1px solid #e2e8f0;
+  transition: all 0.3s;
+}
+.buscador input:focus {
+  outline: none;
+  border-color: #0d6efd;
+  box-shadow: 0 0 0 4px rgba(13, 110, 253, 0.15);
+}
+
+.destinos-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Tarjeta de destino (se ve espectacular en celular) */
+.tarjeta {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+  transition: transform 0.2s;
+  border: 1px solid rgba(0,0,0,0.02);
+}
+.tarjeta:hover {
+  transform: scale(1.01);
+}
+.tarjeta img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  background: #e9ecef;
+}
+.tarjeta .info {
+  padding: 18px;
+}
+.tarjeta .info h3 {
+  font-size: 20px;
+  margin-bottom: 4px;
+  color: #1a202c;
+}
+.tarjeta .info .region {
+  font-size: 14px;
+  color: #0d6efd;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.tarjeta .info p {
+  color: #4a5568;
+  font-size: 15px;
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+.tarjeta .info .precio {
+  font-weight: bold;
+  color: #2d3748;
+  background: #f1f5f9;
+  padding: 4px 12px;
+  border-radius: 20px;
+  display: inline-block;
+  font-size: 14px;
+}
+.tarjeta .acciones {
+  padding: 12px 18px 18px 18px;
+  display: flex;
+  gap: 10px;
+  border-top: 1px solid #f1f5f9;
+}
+.tarjeta .acciones button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 30px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  background: #eef2f6;
+  color: #1a202c;
+  transition: 0.2s;
+}
+.tarjeta .acciones button.ver {
+  background: #0d6efd;
+  color: white;
+}
+.tarjeta .acciones button.ver:hover {
+  background: #0b5ed7;
+}
+
+.cargando {
+  text-align: center;
+  color: #718096;
+  padding: 40px 0;
+}
+
+footer {
+  margin-top: 40px;
+  text-align: center;
+  color: #a0aec0;
+  font-size: 14px;
+  padding: 20px 0;
+}
+
+/* Estilo para el modal de reseñas (lo haremos sencillo con alert por ahora) */
